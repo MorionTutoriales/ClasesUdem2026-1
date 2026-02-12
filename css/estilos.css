@@ -1,0 +1,81 @@
+.barra-negra
+{
+	background-color: #000000;
+	width: 100%;
+	height: 36px;
+	text-align: right;
+}
+.barra-blanca
+{
+	height: 64px;
+	width: 100%;
+	background-color: white;
+	display: flex;
+	align-items: center;
+	overflow: hidden;
+
+	position: sticky;
+	top: 0px;
+}
+
+.barra-blanca ul
+{
+	display: flex;
+	list-style: none;
+	gap: 15px;
+	margin: 0px;
+	align-items: center;
+}
+
+.barra-blanca ul li
+{
+	cursor: pointer;
+	display: flex;
+}
+
+.barra-blanca ul li:not(:first-child)::after
+{
+	content: "v";
+	font-size: 15px;
+	font-weight: bold;
+	color: #80808F;
+	scale: 1.2 0.7;
+	margin-left: 5px;
+}
+
+.barra-blanca ul li:hover
+{
+	color: #173CF1;
+}
+
+.barra-blanca ul li:hover:after
+{
+	color: #173CF1;
+}
+
+.logo
+{
+	width: 75px;
+	margin-right: 8px;
+	margin-top: 11px;
+}
+
+
+body
+{
+	margin: 0px;
+	background-color: #323F3A;
+	font-family: "Open Sans";
+}
+
+.portada
+{
+	width:  100%;
+	height: 500px;
+	background-image: url("../img/portada.png");
+	background-size: cover;
+}
+
+#morion{
+	width: 100px;
+}
