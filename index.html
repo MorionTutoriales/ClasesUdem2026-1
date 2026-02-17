@@ -13,12 +13,12 @@
 <body>
 
 	<div class="barra-negra">
-		<img class="logo" src="img/sony_logo.svg">
+		<img class="logo" src="img/sony_logo.svg" onclick="Down()">
 	</div>
-	<div class="barra-blanca">
+	<div class="barra-blanca" id="blanca">
 		<div>
 			<ul>
-				<li><img src="img/logo_azul.png"></li>
+				<li><img src="img/logo_azul.png" id="logo"></li>
 				<li>Juegos</li>
 				<li>PS5</li>
 				<li>PS4</li>
@@ -33,7 +33,15 @@
 
 
 
-	<div class="portada">
+	<div class="portada" id="portada">
+	</div>
+
+	<div class="tarjetas">
+		<div class="tarjeta" id="tarjeta1"></div>
+		<div class="tarjeta" id="tarjeta2"></div>
+		<div class="tarjeta" id="tarjeta3"></div>
+		<div class="tarjeta" id="tarjeta4"></div>
+		<div class="tarjeta" id="tarjeta5"></div>
 	</div>
 
 	<div id="morion">
@@ -59,5 +67,17 @@
 		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 		
 	</div>
+
+	<script>
+		function Down()
+		{
+			var portada = document.getElementById("portada");
+			portada.style.backgroundImage = 'url("img/portada-down.jpg")';
+			var barraBlanca = document.getElementById("blanca");
+			barraBlanca.classList.toggle("barra-blanca-down");
+			var logo = document.getElementById("logo");
+			logo.src = "img/logo_rojo.png";
+		}
+	</script>
 </body>
 </html>
